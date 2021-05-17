@@ -28,7 +28,6 @@ WeaponAdjustHediffs and ApparelAdjustHediffs both work the same way, but are spe
 
     </comps>
 
-Added to comps for apparel and weapons, these settings handle the main resource application settings for equipment.
 
 * hediff - defines the hediff resource to apply the values to.
 * applyToPart - Accepts body part defs, allows specific application of the resource to a body part. Defaults to whole body.
