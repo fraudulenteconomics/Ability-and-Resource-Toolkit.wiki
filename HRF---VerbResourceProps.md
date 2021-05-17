@@ -34,6 +34,12 @@ This verb class is used to designate verbs that will utilize resources. The foll
 
 Each list item can hold one resource's settings, and each time the verb is used, each will be invoked. 
 
+`<verbClass>HediffResourceFramework.Verb_ResourceSelf</verbClass>`
+
+`<verbClass>HediffResourceFramework.Verb_ResourceTarget</verbClass>`
+
+These values can be added to the verb to enable use of the aformentioned values. Note that ChargeSettings does **NOT** require either of these custom verb classes.
+
 * hediff - defines the hediff resource used.
 * resourcePerUse - defines the amount the resource is adjusted by, accepts positive and negative values. When burstCount is used, this number is adjusted for each round fired, not each verb used. 
 * disableIfMissingHediff - prevents the verb from being used if the defined hediff resource is not present on the pawn.
@@ -58,8 +64,6 @@ Only 1 chargeSettings should be present on any given verb. This allows the verb 
 * damagePerCharge - defines the value that damage is modified by. For flat, the raw value is added per charge. For linear and scalar, the amount is added on top of normal damage (so 0.19 is actually 1.19).
 * damageScaling - accepts Flat, Linear, and Scalar values. Flat adds the value of damagePerCharge for each available charge. Linear increases the damage by 1 + the defined value in a linear fashion (simple interest). Scalar increases the damage by 1 + the defined value in a scaling fashion (compound interest).
 
-`<verbClass>HediffResourceFramework.Verb_ResourceSelf</verbClass>`
+`<li Class="HediffResourceFramework.HediffCompProperties_ChargeResource"/>`
 
-`<verbClass>HediffResourceFramework.Verb_ResourceTarget</verbClass>`
-
-These values can be added to the verb to enable use of the aformentioned values. Note that ChargeSettings does **NOT** require either of these custom verb classes.
+This class must also be added when assigning a charge property to a verb granted via a hediff. Place it as a one-off in the hediff Comps per hediff with a charge property.
