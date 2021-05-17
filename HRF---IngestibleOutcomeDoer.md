@@ -18,7 +18,6 @@ Ingestibles (drugs, food, etc) may also be used to provide and manipulate resour
 		</outcomeDoers>
 	</ingestible>
 
-This outcomedoer class allows resources to be added and adjusted.
 
 * hediffDef - Defines the hediff to be adjusted.
 * applyToPart - Accepts body part defs, allows specific application of the resource to a body part. Defaults to whole body.
