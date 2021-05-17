@@ -1,4 +1,4 @@
-Hediff defs may also be used to adjust hediff resource amounts and maximums.
+These values, added to a hediff comps, allow resource adjustment (also allows other hediffs to affect different resources).
 
 	<comps>
 		<li Class="HediffResourceFramework.HediffCompProperties_AdjustHediffs">
@@ -13,7 +13,6 @@ Hediff defs may also be used to adjust hediff resource amounts and maximums.
 		</li>
 	</comps>
 
-These values, added to a hediff comps, allow resource adjustment (also allows other hediffs to affect different resources).
 
 * hediff - defines he hediff resource to be affected.
 * resourcePerSecond - integer value that determines how much the resource is adjusted, accepts positive and negative values up to 0.00.
