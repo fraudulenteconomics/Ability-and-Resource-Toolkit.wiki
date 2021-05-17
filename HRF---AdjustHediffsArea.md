@@ -1,4 +1,4 @@
-AdjustHediffsArea allows a thing (largely anything, including animals) to push a hediff onto nearby pawns.
+Comp available for all thingdefs with comps that applies the defined hediff resource in a defined area. If applied to apparel or weapons, will only cast the effect while on the ground.
 
 	<comps>
 		<li Class="HediffResourceFramework.CompProperties_AdjustHediffsArea">
@@ -29,7 +29,6 @@ AdjustHediffsArea allows a thing (largely anything, including animals) to push a
 		<li>HediffResourceFramework.PlaceWorker_ShowHediffAreaRadius</li>
 	</placeWorkers>
 
-Comp available for all thingdefs with comps that applies the defined hediff resource in a defined area. If applied to apparel or weapons, will only cast the effect while on the ground.
 
 * stackEffects - boolean value that determines if multiple sources of this effect can stack on the same pawns.
 * stackMax - determines how many sources can stack together on the same pawns.
