@@ -12,4 +12,4 @@ Want to get fancy? Try making a temporary shield consumable! You can look at [HR
 
 Having fun? Found a great interaction? Want to see what others are doing with HRF? Join our discord!
 
-https://discord.gg/ajq7D9Wh
+https://discord.gg/jzPTXucbAC
