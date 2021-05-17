@@ -1,4 +1,4 @@
-DamageDefs may also be used to apply hediffs and hediffResources.
+This mod extension is applied to damagedefs, and it allows damage types to affect resources.
 
 	<modExtensions>
 		<li Class="HediffResourceFramework.EffectOnImpact">
@@ -14,8 +14,6 @@ DamageDefs may also be used to apply hediffs and hediffResources.
 			</resourceEffects>
 		</li>
 	</modExtensions>
-
-This mod extension is applied to damagedefs, and it allows damage types to affect resources.
 
 * hediffDef - defines the resource to be adjusted.
 * adjustTargetResource - integer value that adjusts the resource amount, accepts positive and negative values. Will not overwrite resources that can be 0 value.
