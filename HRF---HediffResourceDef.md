@@ -1,4 +1,4 @@
-The primary def for HRF, the resource def itself. Myriad features are possible with this extended hediffDef.
+This is the custom hediff def for the resources, including the new fields added.
 
 	<HediffResourceFramework.HediffResourceDef>
 		<defName>FE_FusionReactor</defName>
@@ -28,7 +28,6 @@ The primary def for HRF, the resource def itself. Myriad features are possible w
 		<lifetimeTicks>10000</lifetimeTicks>
 	</HediffResourceFramework.HediffResourceDef>     
 
-This is the custom hediff def for the resources, including the new fields added.
 
 * keepWhenEmpty - Boolean that allows a resource to have 0 value without being removed.
 * showResourceBar - boolean that determines whether or not a visual gizmo will appear on the colonist's action bar. Warning, can be very resource intensive and not recommended for all resources.
