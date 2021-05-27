@@ -6,7 +6,7 @@ This verb class is used to designate verbs that will utilize resources. The foll
 	    <li>
 	    	<hediff>FE_ChargeBurstModule</hediff>
 	    	<resourcePerUse>-2</resourcePerUse>
-             <requiredForUse>true</requiredForUse>
+            <requiredForUse>true</requiredForUse>
 	    	<disableIfMissingHediff>false</disableIfMissingHediff>
 	    	<disableReason>Insufficient charge.</disableReason>
 	    	<minimumResourcePerUse>2</minimumResourcePerUse>
