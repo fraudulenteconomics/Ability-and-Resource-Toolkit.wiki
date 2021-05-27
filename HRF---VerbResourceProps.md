@@ -6,6 +6,7 @@ This verb class is used to designate verbs that will utilize resources. The foll
 	    <li>
 	    	<hediff>FE_ChargeBurstModule</hediff>
 	    	<resourcePerUse>-2</resourcePerUse>
+                <requiredForUse>true</requiredForUse>
 	    	<disableIfMissingHediff>false</disableIfMissingHediff>
 	    	<disableReason>Insufficient charge.</disableReason>
 	    	<minimumResourcePerUse>2</minimumResourcePerUse>
@@ -42,6 +43,7 @@ These values can be added to the verb to enable use of the aformentioned values.
 
 * hediff - defines the hediff resource used.
 * resourcePerUse - defines the amount the resource is adjusted by, accepts positive and negative values. When burstCount is used, this number is adjusted for each round fired, not each verb used. 
+* requiredForUse - When true, requires the hediff resource and amount to be available on the pawn. When false, will adjust the resource regardless of any other factors when the verb is used. Great for having nested resources to allow leveling systems.
 * disableIfMissingHediff - prevents the verb from being used if the defined hediff resource is not present on the pawn.
 * disableReason - adds a string message that displays when trying to use the verb when disabled.
 * minimumResourcePerUse - defines the minimum amount of resource required for the verb to be active, typically should match the resourcePerUse value.
